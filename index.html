@@ -6,7 +6,7 @@
 <style>
 :root{--cream:#fdf1e4;--plum:#6b3550;--pink:#f2c0d2;--rose:#dd9db8;--lilac:#cdb8f0;--peach:#f8c9b3}
 *{box-sizing:border-box;margin:0}
-html,body{height:100%;overflow:hidden;color:var(--plum);font:500 1.05rem/1.45 'Quicksand',system-ui,sans-serif;background:#fbeee8 url(images/bow-background.jpg) center/cover fixed}
+html,body{height:100%;overflow:hidden;color:var(--plum);font:500 1.05rem/1.45 'Quicksand',system-ui,sans-serif;background:#fbeee8 url(bow-background.jpg) center/cover fixed}
 .fl{position:fixed;inset:0;pointer-events:none;overflow:hidden}
 .fl span{position:absolute;bottom:-30px;color:#f1a9c4;animation:up linear infinite}
 @keyframes up{to{transform:translateY(-110vh) rotate(20deg)}}
@@ -85,7 +85,7 @@ h1,h2{font:700 2.1rem/1.1 'Dancing Script',cursive;color:var(--plum);margin:12px
 
 <section class="screen" id="s5">
   <h2 style="text-shadow:0 2px 0 #fff">Thank you for forgiving me ♥</h2>
-  <div class="stage"><img alt="A torn paper letter with a pink lily" src="images/paper-letter.jpg"><div class="lt" id="lt"></div></div>
+  <div class="stage"><img alt="A torn paper letter with a pink lily" src="paper-letter.jpg"><div class="lt" id="lt"></div></div>
   <button class="btn" id="again">Replay ↺</button>
 </section>
 
@@ -99,7 +99,7 @@ h1,h2{font:700 2.1rem/1.1 'Dancing Script',cursive;color:var(--plum);margin:12px
 </div></div>
 
 <script>
-const G=['images/gif1-bunny-crying.gif','images/gif2-bunny-corner.gif','images/gif3-cat-tissue.gif','images/gif4-cat-phone.gif'];
+const G=['gif1-bunny-crying.gif','gif2-bunny-corner.gif','gif3-cat-tissue.gif','gif4-cat-phone.gif'];
 const $=s=>document.querySelector(s),scr=[...document.querySelectorAll('.screen')];
 document.querySelectorAll('[data-g]').forEach(i=>i.src=G[+i.dataset.g]);
 const D={her:'Cutiepie',me:'',scratch:'I’m Sorry, my love ♥',letter:"Hey {name},\nI’m truly sorry. I know I hurt you, and I’ve felt bad about it ever since.\nYou mean the world to me. Thank you for forgiving me.\nI promise to love you better."};
